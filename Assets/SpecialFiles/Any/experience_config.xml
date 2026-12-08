@@ -16,6 +16,9 @@
 		<Avatar Name="Jack" AvatarResource="Avatars/Jack/PFB_Jack" RigName="Mixamo" />
 		<Avatar Name="Lisa" AvatarResource="Avatars/Lisa/PFB_Lisa" RigName="Character Creator AR" />
 		<Avatar Name="Lauren" AvatarResource="Avatars/Lauren/PFB_Avatar" RigName="Character Creator AR" />
+		<Avatar Name="Jodd" AvatarResource="Avatars/Jodd/Jodd" RigName="Mixamo" />
+		<Avatar Name="Diamon" AvatarResource="Avatars/Diamon/Diamon_Avatar" RigName="Character Creator AR" />
+		<Avatar Name="Henry" AvatarResource="Avatars/Henry/Henry_Avatar" RigName="Character Creator AR" />
 	</Avatars>
 	<ExperienceProperties />
 	<TrackedProps />

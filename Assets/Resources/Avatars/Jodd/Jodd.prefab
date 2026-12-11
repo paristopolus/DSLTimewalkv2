@@ -24,13 +24,13 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 3663200376689656681}
   serializedVersion: 2
-  m_LocalRotation: {x: -0.007308667, y: 0.035224464, z: -0.028640494, w: 0.99894226}
-  m_LocalPosition: {x: -0.000000026549241, y: 0.22964019, z: -0.00000015063327}
+  m_LocalRotation: {x: -0.75975317, y: 0.025207527, z: 0.6379456, w: 0.12314672}
+  m_LocalPosition: {x: -0.008, y: 0.1127, z: 0.0249}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 1696304261586095007}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_LocalEulerAnglesHint: {x: -12.667, y: -99.184, z: 173.005}
 --- !u!1 &7615919783014708667
 GameObject:
   m_ObjectHideFlags: 0
@@ -143,8 +143,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 6d26c8181a483dd4197c37c75fad5f6a, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  leftGripPose: {fileID: 11400000, guid: c0f52a39702b49e4ea6b0ad3c263b45e, type: 2}
-  rightGripPose: {fileID: 11400000, guid: d8362fc46c044744a8515aa6248cc09b, type: 2}
+  leftGripPose: {fileID: 11400000, guid: 7df96bf16ca8e6741962bcdbee56aa09, type: 2}
+  rightGripPose: {fileID: 11400000, guid: 8e6550bdbb090e54aaf852373feebf8f, type: 2}
   leftHand: {fileID: 6849058265374428545}
   rightHand: {fileID: 3782853055705948224}
   blendInSeconds: 0.12
@@ -173,13 +173,13 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 8333557695021236401}
   serializedVersion: 2
-  m_LocalRotation: {x: -0.0019838074, y: 0.034481414, z: -0.033751577, w: -0.9988333}
-  m_LocalPosition: {x: 0.006, y: 0.138, z: 0}
+  m_LocalRotation: {x: -0.6440448, y: -0.013216048, z: -0.7570842, w: 0.10888123}
+  m_LocalPosition: {x: -0.037198, y: 0.114747, z: 0.019393}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 7747463277189292558}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_LocalEulerAnglesHint: {x: -9.222, y: 80.079, z: -171.386}
 --- !u!1001 &3959733101112444855
 PrefabInstance:
   m_ObjectHideFlags: 0

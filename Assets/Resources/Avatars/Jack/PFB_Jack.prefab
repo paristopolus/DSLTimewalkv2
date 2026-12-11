@@ -95,13 +95,13 @@ MonoBehaviour:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 100374}
-  m_Enabled: 0
+  m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 6d26c8181a483dd4197c37c75fad5f6a, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  leftGripPose: {fileID: 11400000, guid: c0f52a39702b49e4ea6b0ad3c263b45e, type: 2}
-  rightGripPose: {fileID: 11400000, guid: d8362fc46c044744a8515aa6248cc09b, type: 2}
+  leftGripPose: {fileID: 11400000, guid: 7df96bf16ca8e6741962bcdbee56aa09, type: 2}
+  rightGripPose: {fileID: 11400000, guid: 8e6550bdbb090e54aaf852373feebf8f, type: 2}
   leftHand: {fileID: 45495407667842472}
   rightHand: {fileID: 236899954883214102}
   blendInSeconds: 0.12
@@ -113,7 +113,7 @@ MonoBehaviour:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 100374}
-  m_Enabled: 0
+  m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 440626fb27e692d42ae71212dfabd791, type: 3}
   m_Name: 

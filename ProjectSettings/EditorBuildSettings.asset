@@ -8,7 +8,7 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Scenes/Construct.unity
     guid: f9c5d91d0bf27aa42bf8371513d921fe
-  - enabled: 0
+  - enabled: 1
     path: Assets/Scenes/Scene One.unity
     guid: e3495c17f5b3af94ab736152a7f1434a
   - enabled: 0
@@ -45,7 +45,7 @@ EditorBuildSettings:
     path: Assets/Samples/RVSDK - Artanim Common/9.2.3/Tracked Props Sample/Tracked
       Props Sample Scene.unity
     guid: b5b417a26e9246d428b489c6798e68ef
-  - enabled: 0
+  - enabled: 1
     path: Assets/Scenes/Scene0_charSelect.unity
     guid: a5e207c6d05cd2b4e815d9719e0d38c8
   - enabled: 1

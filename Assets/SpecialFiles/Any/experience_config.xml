@@ -13,12 +13,19 @@
 		<Scene SceneName="Scene9_CreditsBlackBox" />
 	</StartScenes>
 	<Avatars>
+		<Avatar Name="Charles" AvatarResource="Avatars/Sensei/Sensei_LODGroup" RigName="Character Creator AR" />
+		<Avatar Name="George" AvatarResource="Avatars/George/George_Avatar_LODGroup" RigName="Character Creator AR" />
 		<Avatar Name="Jack" AvatarResource="Avatars/Jack/PFB_Jack" RigName="Mixamo" />
+		<Avatar Name="Jodd" AvatarResource="Avatars/Jodd/Jodd" RigName="Mixamo" />
+		<Avatar Name="Henry" AvatarResource="Avatars/Henry/Henry_Avatar" RigName="Character Creator AR" />
+		<Avatar Name="Jeffrey" AvatarResource="Avatars/Jeffrey/Jeffrey_Male_Avatar_LODGroup" RigName="Character Creator AR" />
+		<Avatar Name="Kevin" AvatarResource="Avatars/Kevin/Kevin_LODGroup" RigName="Character Creator AR" />
+		<Avatar Name="Diamon" AvatarResource="Avatars/Diamon/Diamon_Avatar" RigName="Character Creator AR" />
+		<Avatar Name="Joyce" AvatarResource="Avatars/Joyce/Joyce_LODGroup" RigName="Character Creator AR" />
 		<Avatar Name="Lisa" AvatarResource="Avatars/Lisa/PFB_Lisa" RigName="Character Creator AR" />
 		<Avatar Name="Lauren" AvatarResource="Avatars/Lauren/PFB_Avatar" RigName="Character Creator AR" />
-		<Avatar Name="Jodd" AvatarResource="Avatars/Jodd/Jodd" RigName="Mixamo" />
-		<Avatar Name="Diamon" AvatarResource="Avatars/Diamon/Diamon_Avatar" RigName="Character Creator AR" />
-		<Avatar Name="Henry" AvatarResource="Avatars/Henry/Henry_Avatar" RigName="Character Creator AR" />
+		<Avatar Name="Pena" AvatarResource="Avatars/Pena/Pena_LODGroup" RigName="Character Creator AR" />
+		<Avatar Name="Sara" AvatarResource="Avatars/Sara/Sara_LODGroup" RigName="Character Creator AR" />
 	</Avatars>
 	<ExperienceProperties />
 	<TrackedProps />

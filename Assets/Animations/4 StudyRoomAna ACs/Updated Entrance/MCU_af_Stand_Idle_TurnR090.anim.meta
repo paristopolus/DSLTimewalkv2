@@ -1,6 +1,11 @@
 fileFormatVersion: 2
+<<<<<<<< HEAD:Assets/Animations/4 StudyRoomAna ACs/Updated Entrance/MCU_af_Stand_Idle_TurnR090.anim.meta
 guid: d2cadfda64574ae49a258266b20a679f
 NativeFormatImporter:
+========
+guid: 06bcf32b099af4740b1ae4eeb03b83e1
+TextScriptImporter:
+>>>>>>>> main:Assets/Resources/Avatars/George/George_Avatar_LODGroup.json.meta
   externalObjects: {}
   mainObjectFileID: 7400000
   userData: 

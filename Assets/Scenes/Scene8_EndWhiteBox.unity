@@ -654,8 +654,8 @@ MonoBehaviour:
   localAttachOffset: {x: 0, y: 0, z: 0}
   localAttachEuler: {x: 0, y: 75, z: 0}
   matchHandRotation: 1
-  autoReturnDistance: 3
   useGravityWhenReleased: 0
+  autoReturnDistance: 0
   onGrabbed:
     m_PersistentCalls:
       m_Calls: []
@@ -2578,8 +2578,8 @@ MonoBehaviour:
   localAttachOffset: {x: 0, y: 0, z: 0}
   localAttachEuler: {x: 0, y: 0, z: 0}
   matchHandRotation: 1
-  autoReturnDistance: 3
   useGravityWhenReleased: 0
+  autoReturnDistance: 0
   onGrabbed:
     m_PersistentCalls:
       m_Calls: []
@@ -5298,8 +5298,8 @@ MonoBehaviour:
   localAttachOffset: {x: 0, y: 0, z: 0}
   localAttachEuler: {x: 0, y: 0, z: 0}
   matchHandRotation: 1
-  autoReturnDistance: 3
   useGravityWhenReleased: 0
+  autoReturnDistance: 0
   onGrabbed:
     m_PersistentCalls:
       m_Calls: []
@@ -10593,8 +10593,8 @@ MonoBehaviour:
   localAttachOffset: {x: 0, y: 0, z: 0}
   localAttachEuler: {x: 0, y: 0, z: 0}
   matchHandRotation: 1
-  autoReturnDistance: 3
   useGravityWhenReleased: 0
+  autoReturnDistance: 0
   onGrabbed:
     m_PersistentCalls:
       m_Calls: []
@@ -10815,8 +10815,8 @@ MonoBehaviour:
   localAttachOffset: {x: 0, y: 0, z: 0}
   localAttachEuler: {x: 0, y: 0, z: 0}
   matchHandRotation: 1
-  autoReturnDistance: 3
   useGravityWhenReleased: 0
+  autoReturnDistance: 0
   onGrabbed:
     m_PersistentCalls:
       m_Calls: []
@@ -13249,8 +13249,8 @@ MonoBehaviour:
   localAttachOffset: {x: 0, y: 0, z: 0}
   localAttachEuler: {x: 0, y: 0, z: 0}
   matchHandRotation: 1
-  autoReturnDistance: 3
   useGravityWhenReleased: 0
+  autoReturnDistance: 0
   onGrabbed:
     m_PersistentCalls:
       m_Calls: []
@@ -13355,8 +13355,8 @@ MonoBehaviour:
   localAttachOffset: {x: 0, y: 0, z: 0}
   localAttachEuler: {x: 90, y: 0, z: 0}
   matchHandRotation: 1
-  autoReturnDistance: 3
   useGravityWhenReleased: 0
+  autoReturnDistance: 0
   onGrabbed:
     m_PersistentCalls:
       m_Calls: []
@@ -13758,8 +13758,8 @@ MonoBehaviour:
   localAttachOffset: {x: 0, y: 0, z: 0}
   localAttachEuler: {x: 0, y: -100, z: 0}
   matchHandRotation: 1
-  autoReturnDistance: 3
   useGravityWhenReleased: 0
+  autoReturnDistance: 0
   onGrabbed:
     m_PersistentCalls:
       m_Calls: []
@@ -15730,8 +15730,8 @@ MonoBehaviour:
   localAttachOffset: {x: 0, y: 0, z: 0}
   localAttachEuler: {x: 0, y: 0, z: 0}
   matchHandRotation: 1
-  autoReturnDistance: 3
   useGravityWhenReleased: 0
+  autoReturnDistance: 0
   onGrabbed:
     m_PersistentCalls:
       m_Calls: []
@@ -20671,8 +20671,8 @@ MonoBehaviour:
   localAttachOffset: {x: 0, y: 0, z: 0}
   localAttachEuler: {x: 0, y: 0, z: 0}
   matchHandRotation: 1
-  autoReturnDistance: 3
   useGravityWhenReleased: 0
+  autoReturnDistance: 0
   onGrabbed:
     m_PersistentCalls:
       m_Calls: []
